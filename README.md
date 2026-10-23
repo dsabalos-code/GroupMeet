@@ -1,6 +1,5 @@
 Orga-Notes
 Project Overview
-
 Orga-Notes is a digital notebook designed to help users create, store, and organize their notes digitally. It will include a built-in arithmetic calculator so that users can perform basic calculations without leaving the application.
 
 Project Status
@@ -76,3 +75,5 @@ Contributors
    
    PDF DOCUMENT:
 [INITIAL DRAFT PROJECT PROPOSAL GROUP 7 (1).docx](https://github.com/user-attachments/files/31556242/INITIAL.DRAFT.PROJECT.PROPOSAL.GROUP.7.1.docx)
+
+[SECOND DRAFT Project Proposal](draft2projProposal.PDF) - Date added: 10/23/2026
