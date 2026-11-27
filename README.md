@@ -1,31 +1,36 @@
-Orga-Notes
+GroupMeet
+
 Project Overview
-Orga-Notes is a digital notebook designed to help users create, store, and organize their notes digitally. It will include a built-in arithmetic calculator so that users can perform basic calculations without leaving the application.
+
+GroupMeet is a Python-based program designed to help users fairly organize and distribute roles and responsibilities in group projects based on each member's capabilities. It uses a combination of self-assessment and peer assessment, allowing members to rate their own capabilities and those of their fellow group members using a scale of 1–5. The program calculates the average ratings to identify the most suitable member for each role, helping promote a more balanced and organized distribution of responsibilities.
 
 Project Status
 
-Quarter 1 — Project Proposal / Conceptualization
+Quarter 2 — Project Proposal (Conceptualization) - Final Draft
 
 Planned Features
 
-- Create and save notes
-- View saved notes
-- Edit notes
-- Delete notes
-- Organize notes
-- Built-in arithmetic calculator
-- Basic input validation
-- Input dates for scheduled events or descriptions
+- Input and store the names of all group members.
+- Input and store the specific roles or responsibilities needed for the project.
+- Allow members to rate their own capabilities for each role using a scale of 1–5.
+- Allow members to rate the capabilities of their fellow group members for each role using a scale of 1–5.
+- Calculate the average capability rating of each member based on self-assessment and peer assessment.
+- Compare the average ratings of all members for each role.
+- Automatically select the member with the highest average rating for each role.
+- Display the final list of assigned roles, selected members, and their corresponding average scores.
+- Create and save the final list of role assignments into a `.txt` file using Python's built-in file handling functions.
 
 Planned Technologies
 
 - Python
 - GitHub
-- JSON for data storage
+- Arrays for storing member names, roles, and capability ratings.
+- Python's built-in open() function for text file manipulation.
+- Text files (.txt) for saving the final list of role assignments.
 
 How to Run / Requirements
 
-Requirements
+ Requirements
 
 - Python 3
 - A Python-compatible code editor or terminal
@@ -36,44 +41,84 @@ How to Run
 1. Download or clone the project repository.
 2. Open the project folder.
 3. Run the Python program.
-4. Follow the instructions displayed by the program.
+4. Enter the number of members participating in the group project.
+5. Input the names of all group members.
+6. Enter the number of roles or responsibilities needed for the project.
+7. Input the names of the roles.
+8. Allow each member to rate their own capabilities and those of their fellow group members for every role using a scale of 1–5.
+9. The program calculates the average ratings and identifies the member with the highest average score for each role.
+10. View the final list of role assignments and their corresponding scores.
+11. Save the generated list into a .txt file.
 
-Note: The project is currently in the planning and early development stage, so the instructions may be updated as development continues.
+Note: The project is currently in the planning and project proposal stage, so the instructions may be updated as development continues.
 
-Sample Interaction / Example Output
+## Sample Interaction / Example Output
 
 ==========
-      Orga-Notes
+  GroupMeet
 ==========
 
-1. Create Note
-2. View Saved Notes
-3. Edit Note
-4. Delete Note
-5. Calculator
-6. Exit
+Enter the number of members your group has: 3
 
-Enter your choice: 5
+Enter the name of the member: Alex
+Enter the name of the member: Jamie
+Enter the name of the member: Taylor
 
------ CALCULATOR -----
-Enter first number: 25
-Enter operator: *
-Enter second number: 4
+Enter the number of roles for this project: 2
 
-Result: 100
+Enter role: Researcher
+Enter role: Presenter
 
-Repository Structure
+----- SELF-ASSESSMENT -----
 
-- README.md — Project overview and repository information
-- Google Docs — Project proposal and documentation
+Members rate their own capabilities
+from 1 to 5 for each role.
 
-Contributors
+----- PEER ASSESSMENT -----
+
+Members rate the capabilities of
+their fellow group members from 1 to 5.
+
+----- AVERAGE RATINGS -----
+
+Researcher:
+Alex: 4.00/5
+Jamie: 4.00/5
+Taylor: 4.33/5
+
+Presenter:
+Alex: 3.00/5
+Jamie: 4.33/5
+Taylor: 4.00/5
+
+========== CHOSEN ROLES ==========
+
+Researcher: Taylor (Score: 4.33/5)
+Presenter: Jamie (Score: 4.33/5)
+
+==================================
+
+Final list saved successfully!
+File: GroupMeet_Results.txt
+
+
+Note: The sample interaction illustrates the planned functionality of the program. The ratings shown are sample values.
+
+{Repository Structure:}
+
+- README.md — Project overview and repository information.
+- Google Docs — Project proposal and documentation.
+- GroupMeet.py — Main Python program (planned).
+- GroupMeet_Results.txt — Saved list of final role assignments (generated by the program).
+
+{Contributors:}
 
 1. Gian Edison C. Pedrero
 2. Caleb Kendrick S. Avenido
 3. Danielle Soffia C. Abalos
    
    PDF DOCUMENT:
-[INITIAL DRAFT PROJECT PROPOSAL GROUP 7 (1).docx](https://github.com/user-attachments/files/31556242/INITIAL.DRAFT.PROJECT.PROPOSAL.GROUP.7.1.docx)
+[INITIAL DRAFT PROJECT PROPOSAL GROUP 7 (1).pdf](https://github.com/user-attachments/files/35508481/INITIAL.DRAFT.PROJECT.PROPOSAL.GROUP.7.1.pdf)
 
-[SECOND DRAFT Project Proposal](draft2projProposal.PDF) - Date added: 10/23/2026
+
+[SECOND DRAFT Project Proposal]() - Date added: 11/27/2026
