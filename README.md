@@ -121,4 +121,4 @@ Note: The sample interaction illustrates the planned functionality of the progra
 [INITIAL DRAFT PROJECT PROPOSAL GROUP 7 (1).pdf](https://github.com/user-attachments/files/35508481/INITIAL.DRAFT.PROJECT.PROPOSAL.GROUP.7.1.pdf)
 
 
-[SECOND DRAFT Project Proposal]() - Date added: 11/27/2026
+[SECOND AND FINAL DRAFT PROJECT PROPOSAL GROUP 7](https://docs.google.com/document/d/1KFhCyItzXSQRB3zIZzT1qEp1ycTym2EcwsqHlNfSYtA/edit?usp=sharing) - Date added: 11/27/2026
