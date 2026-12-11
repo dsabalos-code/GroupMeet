@@ -120,5 +120,8 @@ Note: The sample interaction illustrates the planned functionality of the progra
    PDF DOCUMENT:
 [INITIAL DRAFT PROJECT PROPOSAL GROUP 7 (1).pdf](https://github.com/user-attachments/files/35508481/INITIAL.DRAFT.PROJECT.PROPOSAL.GROUP.7.1.pdf)
 
+FINAL PDF DOCUMENT:
+[SECOND AND FINAL DRAFT PROJECT PROPOSAL GROUP 7]
 
-[SECOND AND FINAL DRAFT PROJECT PROPOSAL GROUP 7](https://docs.google.com/document/d/1KFhCyItzXSQRB3zIZzT1qEp1ycTym2EcwsqHlNfSYtA/edit?usp=sharing) - Date added: 11/27/2026
+[INITIAL DRAFT PROJECT PROPOSAL GROUP 7.pdf]
+(https://github.com/user-attachments/files/36217625/INITIAL.DRAFT.PROJECT.PROPOSAL.GROUP.7.pdf) - Date added: 11/27/2026
