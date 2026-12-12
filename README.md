@@ -117,7 +117,7 @@ Note: The sample interaction illustrates the planned functionality of the progra
 2. Caleb Kendrick S. Avenido
 3. Danielle Soffia C. Abalos
    
-   PDF DOCUMENT:
+INITIAL PDF DOCUMENT:
 [INITIAL DRAFT PROJECT PROPOSAL GROUP 7 (1).pdf](https://github.com/user-attachments/files/35508481/INITIAL.DRAFT.PROJECT.PROPOSAL.GROUP.7.1.pdf)
 
 FINAL PDF DOCUMENT:
